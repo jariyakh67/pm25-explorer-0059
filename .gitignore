@@ -225,5 +225,5 @@ data/
 .env
 
 # week6
-reports/
+reports/*.html
 *.html
